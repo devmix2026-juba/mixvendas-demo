@@ -1,0 +1,17 @@
+{
+  "name": "MixDelivery | Demonstração da Mix Vendas Digitais 2023",
+  "short_name": "MixDelivery",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080a10",
+  "theme_color": "#080a10",
+  "description": "Aplicativo de demonstração desenvolvido pela Mix Vendas Digitais 2023.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
